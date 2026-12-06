@@ -3,7 +3,7 @@
 # George Thomidis
 **Full-Stack Developer · PHP, Laravel & Vue**
 
-+30 ... | [email@gmail.com](mailto:email@gmail.com) | [linkedin.com/in/...](https://linkedin.com/in/) | [github.com/...](https://github.com/) | Greece
++30 6973955371 | [georgethomidis@gmail.com](mailto:georgethomidis@gmail.com) | [linkedin.com/in/george-thomidis](https://linkedin.com/in/george-thomidis-03a952240) | [github.com/gwyneorge](https://github.com/gwyneorge) | Greece
 
 ---
 
