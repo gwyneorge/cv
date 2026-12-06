@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>George Thomidis – CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent: #2f855a;
+    --accent-soft: #f0fdf4;
+    --accent-border: #bbf7d0;
+    --ink: #1e293b;
+    --muted: #64748b;
+    --line: #e2e8f0;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: #f1f5f9;
+    color: var(--ink);
+    font: 13.5px/1.6 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 794px;
+    min-height: 1123px;
+    margin: 32px auto;
+    background: #fff;
+    padding: 48px 52px;
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  }
+
+  /* Header */
+  header {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+  }
+
+  .name {
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .name b {
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  .tagline {
+    margin: 4px 0 14px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  .contact a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s, color 0.15s;
+  }
+
+  .contact a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
+  .contact .sep {
+    color: #cbd5e1;
+  }
+
+  /* Layout */
+  .cols {
+    display: grid;
+    grid-template-columns: 1.85fr 1fr;
+    gap: 44px;
+    align-items: start;
+  }
+
+  h2 {
+    margin: 24px 0 12px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  h2:first-child { margin-top: 0; }
+
+  h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+
+  /* Experience */
+  .job { margin-bottom: 20px; }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .job-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .sub {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin: 2px 0 10px;
+  }
+
+  ul.bullets {
+    margin: 0;
+    padding-left: 16px;
+  }
+
+  ul.bullets li {
+    margin-bottom: 8px;
+    color: #334155;
+  }
+
+  ul.bullets li::marker {
+    color: var(--accent);
+  }
+
+  /* Sidebar Skills & Lists */
+  .skill-group {
+    margin-bottom: 12px;
+  }
+
+  .skill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .tag {
+    background: var(--accent-soft);
+    color: #166534;
+    border: 1px solid var(--accent-border);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .tag.neutral {
+    background: #f8fafc;
+    color: #475569;
+    border-color: var(--line);
+  }
+
+  .edu-item { margin-bottom: 12px; }
+  .edu-degree { font-weight: 600; font-size: 13.5px; }
+
+  .clean-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .clean-list li {
+    padding: 3px 0;
+    font-size: 13px;
+    color: #334155;
+  }
+
+  @media (max-width: 680px) {
+    .page { margin: 0; padding: 28px 22px; min-height: 0; border-radius: 0; box-shadow: none; }
+    .cols { grid-template-columns: 1fr; gap: 28px; }
+    .name { font-size: 28px; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 0; }
+    body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { margin: 0; padding: 42px 48px; box-shadow: none; border-radius: 0; max-width: none; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<main class="page" id="cv"></main>
+
+<script>
+const CV = {
+  first: "George",
+  last: "Thomidis",
+  tagline: "Full-Stack Developer · PHP, Laravel & Vue",
+  contact: [
+    { text: "+30 6973955371" },
+    { text: "georgethomidis@gmail.com", href: "mailto:georgethomidis@gmail.com" },
+    { text: "linkedin.com/in/george-thomidis", href: "https://linkedin.com/in/george-thomidis-03a952240" },
+    { text: "github.com/gwyneorge", href: "https://github.com/gwyneorge" },
+    { text: "Greece" },
+  ],
+  skills: [
+    ["Backend", ["PHP", "Laravel", "REST APIs", "WebSockets", "Socket.IO"]],
+    ["Frontend", ["Vue 3 (Composition API)", "Vite"]],
+    ["Database", ["SQL Server", "MySQL", "SQLite"]],
+    ["Systems", ["Linux", "Git", "VMs", "Docker"]],
+    ["Other", ["Python","Web scraping", "Ai"]],
+  ],
+  experience: [{
+    title: "Laravel Developer",
+    company: "Doppler SA, Greece",
+    period: "3+ years",
+    bullets: [
+      "Lead full-stack development using PHP, Laravel, Vue, and SQL Server.",
+      "Led continuous framework and security upgrades—migrating from Vue 2 (Options API) to Vue 3 (Composition API) and Laravel Mix to Vite—and established the reusable upgrade workflow now adopted as the team standard.",
+      "Engineered a Socket.IO real-time communication layer for IoT device monitoring and control, ERP integrations, and custom cloud filesystem drivers that resolved a six-year storage bottleneck.",
+      "Managed deployments and security updates across all applications, while establishing automated testing from scratch (0 to 100%).",
+    ],
+  }],
+  education: [{ degree: "BSc Computer Science", school: "Hellenic Open University", when: "In progress" }],
+  coursework: ["freeCodeCamp", "Vue School", "Laracasts", "JetBrains Academy"],
+  interests: ["NixOS", "Self-hosting", "Cooking", "Foraging"],
+};
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const sec = (t, body) => `<section><h2>${esc(t)}</h2>${body}</section>`;
+
+const contactHTML = CV.contact
+  .map(c => c.href ? `<a href="${esc(c.href)}">${esc(c.text)}</a>` : `<span>${esc(c.text)}</span>`)
+  .join(`<span class="sep">•</span>`);
+
+const mainCol =
+  sec("Experience", CV.experience.map(j => `
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">${esc(j.title)}</span>
+        <span class="sub" style="margin:0">${esc(j.period)}</span>
+      </div>
+      <div class="sub">${esc(j.company)}</div>
+      <ul class="bullets">${j.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+    </div>`).join(""));
+
+const sideCol =
+  sec("Skills", CV.skills.map(([cat, items]) => `
+    <div class="skill-group">
+      <div class="skill-label">${esc(cat)}</div>
+      <div class="tags">${items.map(i => `<span class="tag">${esc(i)}</span>`).join("")}</div>
+    </div>`).join("")) +
+  sec("Education", CV.education.map(e => `
+    <div class="edu-item">
+      <div class="edu-degree">${esc(e.degree)}</div>
+      <div class="sub">${esc(e.school)} · ${esc(e.when)}</div>
+    </div>`).join("")) +
+  sec("Coursework", `<ul class="clean-list">${CV.coursework.map(c => `<li>${esc(c)}</li>`).join("")}</ul>`) +
+  sec("Interests", `<div class="tags">${CV.interests.map(i => `<span class="tag neutral">${esc(i)}</span>`).join("")}</div>`);
+
+document.getElementById("cv").innerHTML = `
+  <header>
+    <h1 class="name">${esc(CV.first)} <b>${esc(CV.last)}</b></h1>
+    <div class="tagline">${esc(CV.tagline)}</div>
+    <div class="contact">${contactHTML}</div>
+  </header>
+  <div class="cols">
+    <div>${mainCol}</div>
+    <aside>${sideCol}</aside>
+  </div>`;
+</script>
+</body>
+</html>
