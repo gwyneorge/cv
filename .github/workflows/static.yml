@@ -38,7 +38,7 @@ jobs:
           mkdir -p _site
           cp src/cv.html _site/index.html
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           # Upload only the staged CV page
           path: '_site'
